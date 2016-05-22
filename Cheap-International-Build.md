@@ -8,4 +8,5 @@ Based on components easily available internationally:
 - 2x high gain wifi antennas
 
 Wifi adaptor is currently untested, awaiting delivery for testing.
-[Imgur](http://i.imgur.com/nFcEuru.png)
+
+![possible antenna location on wifi dongle](http://i.imgur.com/nFcEuru.png)
