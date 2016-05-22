@@ -5,4 +5,7 @@ Based on components easily available internationally:
 - 1x Raspberry Pi camera
 - 2x Low capacity MicroSD Cards
 - 2x ufl / IPX to full antenna adaptor
-- 2x high gain wifi antennas 
+- 2x high gain wifi antennas
+
+Wifi adaptor is currently untested, awaiting delivery for testing.
+[Imgur](http://i.imgur.com/nFcEuru.png)
