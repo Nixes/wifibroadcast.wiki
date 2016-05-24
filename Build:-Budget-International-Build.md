@@ -1,0 +1,12 @@
+Current cheap wifibroadcast setup
+Based on components easily available internationally:
+- 2x [Cheap Ralink RT5572 Dongles](http://www.aliexpress.com/item/Ralink-RT5572N-Dual-Band-600Mbps-USB-WiFi-Adapter-PCB-Antenna-Wireless-Wi-Fi-Receiver-For-Windows/32649480653.html)
+- 2x Raspberry Pi's of any type excluding Model B v3, one must have a pi camera connector
+- 1x Raspberry Pi camera
+- 2x Low capacity MicroSD Cards
+- 2x ufl / IPX to full antenna adaptor
+- 2x high gain wifi antennas
+
+Wifi adaptor is currently untested, awaiting delivery for testing.
+
+![possible antenna location on wifi dongle](http://i.imgur.com/nFcEuru.png)
