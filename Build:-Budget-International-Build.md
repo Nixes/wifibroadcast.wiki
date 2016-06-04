@@ -17,3 +17,4 @@ Connector is actually one of [these](http://www.digikey.com/product-detail/en/mu
 Research on this connecter:
 * http://www.digikey.com.au/en/product-highlight/m/murata-electronics-north-america/microwave-swf-switch-connector
 * mentioned as a hirose connector here: http://www.netstumbler.org/hardware/wpc54g-ver-2-external-antenna-t12439.html
+* More common name: MS-156
