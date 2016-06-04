@@ -18,3 +18,4 @@ Research on this connecter:
 * http://www.digikey.com.au/en/product-highlight/m/murata-electronics-north-america/microwave-swf-switch-connector
 * mentioned as a hirose connector here: http://www.netstumbler.org/hardware/wpc54g-ver-2-external-antenna-t12439.html
 * More common name: MS-156
+* This adaptor looks perfect http://www.aliexpress.com/item/MS156-TO-SMA-Female-RF-RG178-Cable-15CM-For-LTE-Modem-Yota-LU150-1PC/32600966129.html?ws_ab_test=searchweb201556_0,searchweb201602_2_10037_10017_507_10032_401,searchweb201603_6&btsid=be14d741-faef-4dfb-83be-424fbf0f3e0d
