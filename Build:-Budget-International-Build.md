@@ -13,3 +13,6 @@ Wifi adaptor is currently untested, awaiting delivery for testing.
 
 
 Connector is actually one of [these](http://www.digikey.com/product-detail/en/murata-electronics-north-america/MM8430-2610RB3/490-8451-2-ND/3863192), seems to be some shitty custom coax test connector
+
+Research on this connecter:
+* http://www.digikey.com.au/en/product-highlight/m/murata-electronics-north-america/microwave-swf-switch-connector
