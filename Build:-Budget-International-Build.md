@@ -7,6 +7,8 @@ Based on components easily available internationally:
 - 2x ufl / IPX to full antenna adaptor
 - 2x high gain wifi antennas
 
+Good basestation module? http://www.aliexpress.com/item/2-PCS-LOT-free-shipping-Dual-band-dual-antenna-RT5572-300mbps-wifi-module/32675709902.html?ws_ab_test=searchweb201556_0,searchweb201602_2_10037_10017_507_10032_401,searchweb201603_6&btsid=62c86bf3-7974-487c-abcb-d59e33db3776
+
 Wifi adaptor is currently untested, awaiting delivery for testing.
 
 ![possible antenna location on wifi dongle](http://i.imgur.com/nFcEuru.png)
