@@ -1,6 +1,9 @@
 This should contain notes on any wifi hardware that has been tested, and should always include: wifi chipset, channels used, wifi band.
 
 
+#Antennas
+Please note your helically polarised antennas will do more harm than good for wifi like signals, which are already designed to cope with multipath.
+
 #RT5572
 Used various modules obtained from aliexpress, performance has been mostly uniform.
 
