@@ -10,3 +10,4 @@ The main decision to make here is the frequency you want to run at. Wifi support
 In some cases it is possible to hack wifi dongles to work out of spec at slightly different frequencies such as 2.3ghz, but this has legal implications if you are not a licensed radio operator (who is?) and at that is not even legal with a license in some countries.
 
 Thus in most cases, 5.8ghz is the only legally usable option.
+Unfortunately this leaves us with even fewer options for a wifi dongle, most wifi device manufactures prefer to use PCB antennas for dual band devices as they can better make antennas that function for both frequencies cheaper. This results in very few 5.8ghz capable dongles with a standard SMA connector.
