@@ -15,3 +15,9 @@ Raspividyuv is obviously pulling frames back to the ARM, therefore another place
 
 There are subtleties involved on the GPU side. Format conversions and some other image processing is done using the Vector Register File (VRF) which is the heart of the SIMD side of the GPU. There are 2 of them, but the RTOS doesn't dynamically shift processes between cores. The main things that will use that are the format conversion on the output of the component (particularly if you ask for RGB), tuner algorithms (AGC, AWB, etc), and the denoise algorithm. You can disable the denoise algorithm using MMAL_PARAMETER_VIDEO_DENOISE if you think that is what is causing your issue, but there's no debug available to tell you what the loading/contention is on the VRF - suck it and see.
 ```
+
+Break down of latency composition (based on some benefitiv experiments):
+- 40ms Image Acquisition (buffering 2 frames?)
+- 10ms Frame Encode (h.264) 
+- 10ms Wi-Fi + FEC
+- Reception + FEC Decoding + Display: Remaining ~50-100ms 
