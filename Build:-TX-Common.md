@@ -1,5 +1,5 @@
 #Why are choices so limited?
-The video transmission side of the video system is the least flexible in terms of hardware. It must be a device with hardware h264 / mjpeg encoding, and it should be a device with a direct connection to a camera to reduce latency. This hardware must also have 
+The video transmission side of the video system is the least flexible in terms of hardware. It must be a device with hardware h264 / mjpeg encoding, and it should be a device with a direct connection to a camera to reduce latency. This hardware must also be running linux (preferably something modern for better wifi device support). There are very few small board computers that fulfill all these needs, and even fewer that are affordable.
 
 
 #Mainboard
