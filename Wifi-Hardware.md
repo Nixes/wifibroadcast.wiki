@@ -1,5 +1,7 @@
 This should contain notes on any wifi hardware that has been tested, and should always include: wifi chipset, channels used, wifi band.
 
+#TX Power
+Transmission power differs substantially by region, a good list of allowed power levels can be found [here](https://w.wol.ph/2015/08/28/maximum-wifi-transmission-power-country/).
 
 #Antennas
 Please note your helically polarised antennas will do more harm than good for wifi like signals, which are already designed to cope with multipath.
