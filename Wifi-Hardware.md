@@ -13,7 +13,7 @@ Observations:
 - TX Performance Poor
 - RX Sensitivity is very good, especially for 5.8g
 - Driver supports almost all available options
-- Only works reliably with modernish (2yrs or yonger) linux kernels
+- Only works reliably with modernish (2yrs or younger) linux kernels
 - Supports channel 14 in rx and tx modes
 
 ## Intel 5300
